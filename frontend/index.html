@@ -3,38 +3,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel and Tourism</title>
+    <title>Travel & Tourism - Your Adventure Awaits</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
         <div class="container">
             <div id="branding">
-                <h1><span class="highlight">Travel</span> & Tourism</h1>
+                <h1><a href="index.html"><span class="highlight">Travel</span> &amp; Tourism</a></h1>
             </div>
             <nav>
                 <ul>
                     <li class="current"><a href="index.html">Home</a></li>
                     <li><a href="packages.html">Packages</a></li>
-                    <li><a href="login.html">Login/Register</a></li>
+                    <ul id="dynamic-nav"></ul>
                 </ul>
             </nav>
         </div>
     </header>
 
+    <!-- Hero Section -->
     <section id="showcase">
-        <div class="container">
+        <div class="showcase-content">
             <h1>Your Adventure Awaits</h1>
-            <p>Discover the world's most beautiful destinations.</p>
+            <p>Discover the world's most beautiful destinations with our curated travel packages.</p>
+            <a href="packages.html" class="btn btn-primary" style="margin-right:12px">Explore Packages</a>
+            <a href="register.html" class="btn btn-secondary">Get Started Free</a>
         </div>
     </section>
 
-    <section id="main">
+    <!-- Features Section -->
+    <section id="features">
         <div class="container">
-            <h2>Welcome to our Website</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada. Curabitur quis lectus ut justo ultrices tincidunt. Integer et egestas libero. Aenean et nulla eu leo porta sodales. Suspendisse potenti. In hac habitasse platea dictumst.</p>
+            <div class="section-title">
+                <h2>Why Choose Us?</h2>
+                <div class="underline"></div>
+                <p>We offer the best travel experiences at competitive prices</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <span class="icon">✈️</span>
+                    <h3>Best Destinations</h3>
+                    <p>Handpicked destinations worldwide with curated itineraries for unforgettable experiences.</p>
+                </div>
+                <div class="feature-item">
+                    <span class="icon">💰</span>
+                    <h3>Best Prices</h3>
+                    <p>Competitive pricing with no hidden fees. Get the best value for your travel budget.</p>
+                </div>
+                <div class="feature-item">
+                    <span class="icon">🛡️</span>
+                    <h3>Safe Travel</h3>
+                    <p>Your safety is our priority. All packages come with 24/7 customer support.</p>
+                </div>
+                <div class="feature-item">
+                    <span class="icon">🌟</span>
+                    <h3>Expert Guides</h3>
+                    <p>Professional local guides who know their destinations inside and out.</p>
+                </div>
+            </div>
         </div>
     </section>
+
+    <!-- Featured Packages Section -->
+    <section id="featured" style="background:#f4f6f8">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Packages</h2>
+                <div class="underline"></div>
+                <p>Explore our most popular travel packages</p>
+            </div>
+            <div class="package-list" id="featured-packages">
+                <!-- Packages loaded via JS -->
+            </div>
+            <div style="text-align:center;margin-top:35px">
+                <a href="packages.html" class="btn btn-primary">View All Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Travelers Say</h2>
+                <div class="underline"></div>
+                <p>Real reviews from real adventurers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The Paris trip was absolutely magical. Every detail was perfectly arranged. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <img class="avatar" src="https://i.pravatar.cc/45?img=1" alt="Sarah">
+                        <div>
+                            <strong>Sarah Johnson</strong>
+                            <span>Parisian Dreams Package</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Tokyo blew my mind! The team organized everything perfectly, from the bullet train to the tea ceremony."</p>
+                    <div class="testimonial-author">
+                        <img class="avatar" src="https://i.pravatar.cc/45?img=3" alt="Michael">
+                        <div>
+                            <strong>Michael Chen</strong>
+                            <span>Tokyo Express Package</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Bali was paradise! Beautiful villas, amazing food, and the most relaxing vacation of my life."</p>
+                    <div class="testimonial-author">
+                        <img class="avatar" src="https://i.pravatar.cc/45?img=5" alt="Emma">
+                        <div>
+                            <strong>Emma Williams</strong>
+                            <span>Bali Escape Package</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>✈️ Travel &amp; Tourism</h3>
+                    <p style="font-size:0.9rem">Your trusted travel partner for unforgettable adventures around the world.</p>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Destinations</h3>
+                    <ul>
+                        <li><a href="packages.html">Paris, France</a></li>
+                        <li><a href="packages.html">Tokyo, Japan</a></li>
+                        <li><a href="packages.html">Bali, Indonesia</a></li>
+                        <li><a href="packages.html">Dubai, UAE</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>📧 info@travel.com</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📍 123 Travel Street, NY</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Travel &amp; Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>

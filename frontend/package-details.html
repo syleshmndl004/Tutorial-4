@@ -3,24 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Package Details</title>
+    <title>Package Details - Travel &amp; Tourism</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="packages.html">Packages</a></li>
-                <li><a href="login.html">Login/Register</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <div id="branding">
+                <h1><a href="index.html"><span class="highlight">Travel</span> &amp; Tourism</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="current"><a href="packages.html">Packages</a></li>
+                    <ul id="dynamic-nav"></ul>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>Package Details</h1>
-        <!-- Package details will go here -->
-    </main>
+    <section id="main" style="padding-top:30px">
+        <div class="container">
+            <div class="breadcrumb" id="breadcrumb">
+                <a href="index.html">Home</a> <span>›</span> <a href="packages.html">Packages</a> <span>›</span> Details
+            </div>
+            <div id="package-detail-container">
+                <p style="text-align:center;color:#777;padding:40px">Loading package details...</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Travel &amp; Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>

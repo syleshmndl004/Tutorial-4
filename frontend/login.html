@@ -3,31 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
+    <title>Login - Travel &amp; Tourism</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="packages.html">Packages</a></li>
-                <li><a href="login.html">Login/Register</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <div id="branding">
+                <h1><a href="index.html"><span class="highlight">Travel</span> &amp; Tourism</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <ul id="dynamic-nav"></ul>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>Login</h1>
-        <form>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email">
-            <label for="password">Password:</label>
-            <input type="password" id="password" name="password">
-            <button type="submit">Login</button>
-        </form>
-        <p>Don't have an account? <a href="register.html">Register here</a>.</p>
-    </main>
+    <section style="padding:60px 0;background:#f4f6f8;min-height:calc(100vh - 70px)">
+        <div class="form-container">
+            <h1>🔐 Welcome Back</h1>
+            <p style="text-align:center;color:#777;margin-bottom:25px">Sign in to your account</p>
+            <div id="login-alert"></div>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <div class="form-submit">
+                    <button type="submit" class="btn btn-primary">Login</button>
+                </div>
+            </form>
+            <div class="form-footer">
+                <p>Don't have an account? <a href="register.html">Register here</a></p>
+                <p style="margin-top:10px;font-size:0.85rem;color:#999">Demo Admin: admin@travel.com / admin123</p>
+            </div>
+        </div>
+    </section>
 
     <script src="js/script.js"></script>
 </body>

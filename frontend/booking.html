@@ -3,26 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Booking</title>
+    <title>Book a Package - Travel &amp; Tourism</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="packages.html">Packages</a></li>
-                <li><a href="booking-history.html">Booking History</a></li>
-                <li><a href="#">Logout</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <div id="branding">
+                <h1><a href="index.html"><span class="highlight">Travel</span> &amp; Tourism</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <ul id="dynamic-nav"></ul>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>Book a Package</h1>
-        <!-- Booking form will go here -->
-    </main>
+    <div class="page-banner">
+        <div class="container">
+            <h1>📋 Book Your Package</h1>
+            <p>Complete your booking details below</p>
+        </div>
+    </div>
+
+    <section style="padding:40px 0">
+        <div class="container">
+            <div style="display:grid;grid-template-columns:1fr 340px;gap:30px;align-items:start">
+                <!-- Booking Form -->
+                <div style="background:#fff;border-radius:8px;padding:35px;box-shadow:var(--shadow)">
+                    <h2 style="margin-bottom:20px;color:var(--dark)">Booking Details</h2>
+                    <div id="booking-alert"></div>
+                    <form id="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullname">Full Name</label>
+                                <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="travelers">Number of Travelers</label>
+                                <input type="number" id="travelers" name="travelers" min="1" max="20" value="1" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="travel-date">Travel Date</label>
+                                <input type="date" id="travel-date" name="travel-date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="room-type">Room Type</label>
+                                <select id="room-type" name="room-type">
+                                    <option value="standard">Standard Room</option>
+                                    <option value="deluxe">Deluxe Room</option>
+                                    <option value="suite">Suite</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="special-requests">Special Requests (optional)</label>
+                            <textarea id="special-requests" name="special-requests" rows="3" placeholder="Any dietary requirements, accessibility needs, or special occasions..."></textarea>
+                        </div>
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary">Confirm Booking ✅</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Package Summary -->
+                <div>
+                    <h3 style="margin-bottom:15px;color:var(--dark)">Order Summary</h3>
+                    <div id="booking-summary">
+                        <p style="color:#777;text-align:center;padding:20px">Loading package...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Travel &amp; Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 
     <script src="js/script.js"></script>
+    <script>
+        // Set minimum date to today
+        document.addEventListener('DOMContentLoaded', function() {
+            const dateInput = document.getElementById('travel-date');
+            if (dateInput) {
+                const today = new Date().toISOString().split('T')[0];
+                dateInput.min = today;
+            }
+        });
+    </script>
 </body>
 </html>

@@ -3,56 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Packages</title>
+    <title>Travel Packages - Travel &amp; Tourism</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
         <div class="container">
             <div id="branding">
-                <h1><span class="highlight">Travel</span> & Tourism</h1>
+                <h1><a href="index.html"><span class="highlight">Travel</span> &amp; Tourism</a></h1>
             </div>
             <nav>
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li class="current"><a href="packages.html">Packages</a></li>
-                    <li><a href="login.html">Login/Register</a><s/li>
+                    <ul id="dynamic-nav"></ul>
                 </ul>
             </nav>
         </div>
     </header>
 
+    <div class="page-banner">
+        <div class="container">
+            <h1>✈️ Our Travel Packages</h1>
+            <p>Choose from our hand-picked destinations and create unforgettable memories</p>
+        </div>
+    </div>
+
     <section id="main">
         <div class="container">
-            <h2>Our Packages</h2>
-            <div class="package-list">
-                <div class="package">
-                    <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Paris">
-                    <h3>Parisian Dreams</h3>
-                    <p>Experience the romance of Paris. Visit the Eiffel Tower, Louvre Museum, and enjoy a cruise on the Seine.</p>
-                    <p><strong>Price:</strong> $1200</p>
-                    <a href="package-details.html?id=1"><button>View Details</button></a>
-                    <a href="booking.html?id=1"><button>Book Now</button></a>
-                </div>
-                <div class="package">
-                    <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tokyo">
-                    <h3>Tokyo Express</h3>
-                    <p>Explore the vibrant culture of Tokyo. From ancient temples to modern skyscrapers, Tokyo has it all.</p>
-                    <p><strong>Price:</strong> $1500</p>
-                    <a href="package-details.html?id=2"><button>View Details</button></a>
-                    <a href="booking.html?id=2"><button>Book Now</button></a>
-                </div>
-                <div class="package">
-                    <img src="https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="New York">
-                    <h3>New York Adventure</h3>
-                    <p>The city that never sleeps. See the Statue of Liberty, Times Square, and Central Park.</p>
-                    <p><strong>Price:</strong> $1000</p>
-                    <a href="package-details.html?id=3"><button>View Details</button></a>
-                    <a href="booking.html?id=3"><button>Book Now</button></a>
-                </div>
+            <div class="package-list" id="packages-grid">
+                <!-- Packages loaded via JS -->
+                <p style="color:#777;text-align:center;grid-column:1/-1">Loading packages...</p>
             </div>
         </div>
     </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Travel &amp; Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
