@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Packages - Admin - Travel &amp; Tourism</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1><a href="../index.html"><span class="highlight">Travel</span> &amp; Tourism</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <ul id="dynamic-nav"></ul>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-user">
+                <div class="avatar">A</div>
+                <h3>Admin Panel</h3>
+                <p style="color:#aaa;font-size:0.8rem">admin@travel.com</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="dashboard.html">📊 Dashboard</a>
+                    </li>
+                    <li class="active">
+                        <a href="manage-packages.html">📦 Manage Packages</a>
+                    </li>
+                    <li>
+                        <a href="../booking-history.html">📋 All Bookings</a>
+                    </li>
+                    <li>
+                        <a href="../packages.html">✈️ View Packages</a>
+                    </li>
+                    <li>
+                        <a href="#" onclick="Auth.logout()">🚪 Logout</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-content">
+            <div id="main-alert"></div>
+            <div class="admin-actions">
+                <h2>📦 Manage Packages</h2>
+                <button id="add-package-btn" class="btn btn-primary">+ Add New Package</button>
+            </div>
+
+            <div style="background:#fff;border-radius:8px;box-shadow:var(--shadow);overflow:hidden">
+                <div class="booking-table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Package Name</th>
+                                <th>Duration</th>
+                                <th>Price</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="packages-table-body">
+                            <tr><td colspan="5" style="text-align:center;color:#777;padding:20px">Loading packages...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Add/Edit Package Modal -->
+    <div class="modal-overlay" id="package-modal">
+        <div class="modal">
+            <h2 id="modal-title">Add New Package</h2>
+            <div id="pkg-alert"></div>
+            <form id="package-form">
+                <input type="hidden" id="package-id">
+
+                <div class="form-group">
+                    <label for="pkg-name">Package Name <span style="color:red">*</span></label>
+                    <input type="text" id="pkg-name" placeholder="e.g. Parisian Dreams" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="pkg-destination">Destination <span style="color:red">*</span></label>
+                        <input type="text" id="pkg-destination" placeholder="e.g. Paris, France" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="pkg-duration">Duration</label>
+                        <input type="text" id="pkg-duration" placeholder="e.g. 7 Days / 6 Nights">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="pkg-price">Price per Person ($) <span style="color:red">*</span></label>
+                    <input type="number" id="pkg-price" min="0" step="0.01" placeholder="e.g. 1200" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="pkg-image">Image URL</label>
+                    <input type="url" id="pkg-image" placeholder="https://example.com/image.jpg">
+                </div>
+
+                <div class="form-group">
+                    <label for="pkg-description">Description</label>
+                    <textarea id="pkg-description" rows="3" placeholder="Describe the package..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>What's Included</label>
+                    <div id="includes-container"></div>
+                    <button type="button" id="add-include-btn" class="btn btn-outline btn-sm" style="margin-top:6px">+ Add Item</button>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" id="modal-cancel" class="btn btn-outline">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Package</button>
+                </div>
+            </form>
+            <button id="modal-close" style="position:absolute;top:15px;right:20px;background:none;border:none;font-size:1.5rem;cursor:pointer;color:#666">&times;</button>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

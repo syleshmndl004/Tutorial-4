@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Travel &amp; Tourism</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1><a href="index.html"><span class="highlight">Travel</span> &amp; Tourism</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <ul id="dynamic-nav"></ul>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-user">
+                <div class="avatar" id="user-avatar">U</div>
+                <h3 id="user-name">User</h3>
+                <p id="user-email">user@email.com</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active">
+                        <a href="user-dashboard.html">🏠 Dashboard</a>
+                    </li>
+                    <li>
+                        <a href="packages.html">✈️ Browse Packages</a>
+                    </li>
+                    <li>
+                        <a href="booking-history.html">📋 My Bookings</a>
+                    </li>
+                    <li>
+                        <a href="#" onclick="Auth.logout()">🚪 Logout</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-content">
+            <h2>👋 Welcome back, <span id="user-name-greeting">User</span>!</h2>
+
+            <!-- Stats -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-icon">📦</span>
+                    <span class="stat-value" id="total-bookings">0</span>
+                    <span class="stat-label">Total Bookings</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">✅</span>
+                    <span class="stat-value" id="confirmed-bookings">0</span>
+                    <span class="stat-label">Confirmed</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">💰</span>
+                    <span class="stat-value" id="total-spent">$0</span>
+                    <span class="stat-label">Total Spent</span>
+                </div>
+            </div>
+
+            <!-- Recent Bookings -->
+            <div style="background:#fff;border-radius:8px;padding:25px;box-shadow:var(--shadow)">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+                    <h3 style="color:var(--dark)">Recent Bookings</h3>
+                    <a href="booking-history.html" class="btn btn-outline btn-sm">View All</a>
+                </div>
+                <div id="recent-bookings">
+                    <p style="color:#777;text-align:center;padding:20px">Loading...</p>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div style="margin-top:25px;display:flex;gap:15px;flex-wrap:wrap">
+                <a href="packages.html" class="btn btn-primary">✈️ Book New Trip</a>
+                <a href="booking-history.html" class="btn btn-outline">📋 All Bookings</a>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const nameGreeting = document.getElementById('user-name-greeting');
+            const user = Auth.currentUser();
+            if (user && nameGreeting) nameGreeting.textContent = user.name.split(' ')[0];
+        });
+    </script>
+</body>
+</html>
