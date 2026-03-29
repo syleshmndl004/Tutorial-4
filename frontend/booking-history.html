@@ -3,25 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Booking History</title>
+    <title>My Booking History – Travel &amp; Tourism</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="packages.html">Packages</a></li>
-                <li><a href="booking-history.html">Booking History</a></li>
-                <li><a href="#">Logout</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <div id="branding">
+                <h1><span class="highlight">Travel</span> &amp; Tourism</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li class="current"><a href="booking-history.html">My Bookings</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>My Booking History</h1>
-        <!-- Booking history will be listed here -->
-    </main>
+    <section class="history-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Booking History</h2>
+                <div class="underline"></div>
+                <p>View and manage all your travel bookings.</p>
+            </div>
+            <div id="history-wrap">
+                <!-- Populated by script.js -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Travel &amp; Tourism. All rights reserved.</p>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
