@@ -3,38 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel and Tourism</title>
+    <title>Travel & Tourism – Discover the World</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
         <div class="container">
             <div id="branding">
-                <h1><span class="highlight">Travel</span> & Tourism</h1>
+                <h1><span class="highlight">Travel</span> &amp; Tourism</h1>
             </div>
             <nav>
                 <ul>
                     <li class="current"><a href="index.html">Home</a></li>
                     <li><a href="packages.html">Packages</a></li>
-                    <li><a href="login.html">Login/Register</a></li>
+                    <li><a href="booking-history.html">My Bookings</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
+    <!-- Hero Section -->
     <section id="showcase">
-        <div class="container">
+        <div class="showcase-content">
             <h1>Your Adventure Awaits</h1>
-            <p>Discover the world's most beautiful destinations.</p>
+            <p>Discover the world's most breathtaking destinations with our expertly crafted travel packages.</p>
+            <a href="packages.html" class="btn btn-primary">Explore Packages</a>
         </div>
     </section>
 
-    <section id="main">
+    <!-- Features Section -->
+    <section id="features">
         <div class="container">
-            <h2>Welcome to our Website</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada. Curabitur quis lectus ut justo ultrices tincidunt. Integer et egestas libero. Aenean et nulla eu leo porta sodales. Suspendisse potenti. In hac habitasse platea dictumst.</p>
+            <div class="section-title">
+                <h2>Why Choose Us</h2>
+                <div class="underline"></div>
+                <p>We make your dream vacation a reality with unbeatable service and value.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon">✈️</div>
+                    <h3>Expert Guides</h3>
+                    <p>Our certified travel experts plan every detail to ensure a seamless experience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💰</div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>Find a lower price and we'll match it. Great trips shouldn't cost a fortune.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🛡️</div>
+                    <h3>Safe &amp; Secure</h3>
+                    <p>All bookings are fully insured and protected so you can travel with peace of mind.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🌍</div>
+                    <h3>Global Destinations</h3>
+                    <p>From Asia to the Americas, we offer packages to over 50 stunning destinations.</p>
+                </div>
+            </div>
         </div>
     </section>
+
+    <!-- Featured Packages Section -->
+    <section id="main">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Packages</h2>
+                <div class="underline"></div>
+                <p>Hand-picked trips for every type of traveller.</p>
+            </div>
+            <div class="package-list" id="featured-packages">
+                <!-- Populated by script.js -->
+            </div>
+            <div style="text-align:center;margin-top:40px;">
+                <a href="packages.html" class="btn btn-primary">View All Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Travel &amp; Tourism. All rights reserved. | <a href="packages.html">Packages</a> | <a href="login.html">Login</a></p>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>

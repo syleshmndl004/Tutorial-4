@@ -3,24 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Package Details</title>
+    <title>Package Details – Travel &amp; Tourism</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="packages.html">Packages</a></li>
-                <li><a href="login.html">Login/Register</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <div id="branding">
+                <h1><span class="highlight">Travel</span> &amp; Tourism</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="current"><a href="packages.html">Packages</a></li>
+                    <li><a href="booking-history.html">My Bookings</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>Package Details</h1>
-        <!-- Package details will go here -->
-    </main>
+    <section class="package-detail-section">
+        <div class="container">
+            <div id="package-detail-wrap">
+                <!-- Populated by script.js -->
+                <p style="text-align:center;padding:60px;color:var(--gray);">Loading package details…</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Travel &amp; Tourism. All rights reserved.</p>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
